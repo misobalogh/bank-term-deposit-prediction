@@ -74,7 +74,7 @@ All preprocessing is handled by the `DataProcessor` class, which allows flexible
 I spent a lot of time visualizing relationships in the data. Here are some highlights:
 
 ### Target Variable Distribution
-![Target Distribution](docs/target_var_pie.png)
+![Target Distribution](docs/assets/target_var_pie.png)
 
 ### Key Insights:
 
@@ -85,7 +85,7 @@ I spent a lot of time visualizing relationships in the data. Here are some highl
 - Clients who subscribed in **previous campaigns** were much easier to convert again
 
 ### Example: Subscription Rate by Job
-![Subscription by Job](docs/subscription_rate_job.png)
+![Subscription by Job](docs/assets/subscription_rate_job.png)
 
 For more visualizations, check out eda.ipynb.
 
@@ -117,20 +117,20 @@ I implemented several architectures in nn_model.ipynb:
 - Trained for **2,000 epochs** with no regularization
 - **Result:** 99.43% train accuracy, but only **70.57% test accuracy** - classic overfitting
 
-![Overfitting Curves](docs/overfit_training_curves.png)
+![Overfitting Curves](docs/assets/overfit_training_curves.png)
 
 #### 2. **Early Stopping**
 - Same architecture, but stopped training after **20 epochs without validation improvement**
 - **Result:** 79.21% train, **80.61% test** - much better generalization
 
-![Early Stopping](docs/early_stop_curves.png)
+![Early Stopping](docs/assets/early_stop_curves.png)
 
 #### 3. **Dropout Regularization**
 - Implemented custom dropout layer (probability = 0.5)
 - Applied after each ReLU activation
 - **Result:** Reduced overfitting significantly compared to the baseline
 
-![Dropout Comparison](docs/dropout_rates_comparision_acc.png)
+![Dropout Comparison](docs/assets/dropout_rates_comparision_acc.png)
 
 ---
 
@@ -149,7 +149,7 @@ I ran a **grid search** over 144+ configurations testing:
 - **Early stopping patience:** 50
 - **Test accuracy:** **81.23%**
 
-![Best Model](docs/best_twolayer.png)
+![Best Model](docs/assets/best_twolayer.png)
 
 Interestingly, **simpler models performed better** - deep networks (6+ layers) tended to overfit even with dropout.
 
@@ -163,7 +163,7 @@ Interestingly, **simpler models performed better** - deep networks (6+ layers) t
 - **Test Accuracy:** **81.23%**
 
 ### Confusion Matrix (Test Set):
-![Best Confusion Matrix](docs/best_twolayer_cm.png)
+![Best Confusion Matrix](docs/assets/best_twolayer_cm.png)
 
 ### Recommendations for the Bank:
 
@@ -208,7 +208,7 @@ pip install -r requirements.txt
 
 ## Acknowledgements
 
-Dataset from the [UCI Machine Learning Repository](https://archive.ics.uci.edu/ml/datasets/Bank+Marketing).
+Dataset from the [UCI Machine Learning Repository](httpsassets/://archive.ics.uci.edu/ml/datasets/Bank+Marketing).
 
 This project was completed as part of my coursework at **Slovak University of Technology in Bratislava**.
 
